@@ -1,0 +1,23 @@
+{
+  "name": "claude-scheduling-skills",
+  "version": "1.0.0",
+  "description": "5 free, copy-paste Claude skills for scheduling and admin for small businesses — propose times, cut no-shows, onboard new clients and hires, write SOPs, and clean up a busy calendar. By Ootto.",
+  "author": {
+    "name": "Ootto",
+    "url": "https://www.ootto.ai"
+  },
+  "license": "MIT",
+  "homepage": "https://www.ootto.ai",
+  "repository": "https://github.com/Ootto-AI/claude-scheduling-skills",
+  "category": "scheduling",
+  "keywords": [
+    "scheduling",
+    "appointments",
+    "no-shows",
+    "calendar",
+    "admin",
+    "claude-skills",
+    "small-business",
+    "ootto"
+  ]
+}

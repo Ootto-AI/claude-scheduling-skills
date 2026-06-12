@@ -1,0 +1,34 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ootto-scheduling-skills",
+  "owner": {
+    "name": "Ootto",
+    "url": "https://www.ootto.ai"
+  },
+  "metadata": {
+    "description": "Free Claude skills for scheduling and admin — propose times, cut no-shows, onboard new clients and hires, write SOPs, and clean up a busy calendar. By Ootto, the AI autopilot for small business."
+  },
+  "plugins": [
+    {
+      "name": "claude-scheduling-skills",
+      "source": "./",
+      "description": "5 free, copy-paste Claude skills for scheduling and admin: Meeting Scheduler Reply, Reminder & No-Show Reducer, Onboarding Checklist, SOP Writer, and Calendar Cleanup.",
+      "author": {
+        "name": "Ootto",
+        "url": "https://www.ootto.ai"
+      },
+      "category": "scheduling",
+      "homepage": "https://www.ootto.ai",
+      "keywords": [
+        "scheduling",
+        "appointments",
+        "no-shows",
+        "calendar",
+        "admin",
+        "claude-skills",
+        "small-business",
+        "ootto"
+      ]
+    }
+  ]
+}
